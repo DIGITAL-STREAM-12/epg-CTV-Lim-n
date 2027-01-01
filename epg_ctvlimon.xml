@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv generator-info-name="CTVLimon-EPG-Scraper" generator-info-url="https://ctvlimon.com/programacion/">
+  <channel id="CTVLimon.cr">
+    <display-name lang="es">CTV Limón (Casino TV)</display-name>
+    <icon src="https://ctvlimon.com/uploads/a05a1fe9bfecb390c13858bd.png"/>
+  </channel>
+  <programme start="20261231000000 -0600" stop="20261231040000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Madrugadas de Peliculas</title>
+    <desc lang="es">Disfruta de una selección de películas para todos los gustos, llenas de acción, romance, aventura y emoción. Acompáñanos y vive el mejor entretenimiento en tu pantalla.</desc>
+    <category lang="es">Peliculas</category>
+  </programme>
+  <programme start="20261231040000 -0600" stop="20261231043000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Tres Chiflados</title>
+    <desc lang="es">Disfruta de las disparatadas aventuras de Moe, Larry y Curly, un trío inolvidable que convierte cualquier situación cotidiana en un festival de golpes, ocurrencias y risas.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/13d49353dfe582fdf76e5ce5.webp"/>
+  </programme>
+  <programme start="20261231043000 -0600" stop="20261231050000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Escalofríos</title>
+    <desc lang="es">Prepárate para vivir historias de misterio, terror y suspenso. Cada episodio te llevará a un mundo sobrenatural lleno de criaturas extrañas, secretos y sorpresas inesperadas.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/22e00347657cd774ce0bf0fc.webp"/>
+  </programme>
+  <programme start="20261231050000 -0600" stop="20261231052500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Familia Monster</title>
+    <desc lang="es">¡Las Mañanitas Rancheras! Disfruta tus mañanas con la mejor música ranchera, grandes intérpretes y canciones inolvidables. Un programa lleno de tradición, alegría y música, ¡solo éxitos!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/649f96969c127cb00ec0cfab.webp"/>
+  </programme>
+  <programme start="20261231053000 -0600" stop="20261231055500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Locos Addams</title>
+    <desc lang="es">Disfruta las ocurrencias del ingenioso Tres Patines, el severo Juez y el Secretario. Un clásico de la comedia radial cubana, lleno de humor, enredos y carcajadas que nunca pasan de moda</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/000a5d92a21b1ddd027f580f.webp"/>
+  </programme>
+  <programme start="20261231060000 -0600" stop="20261231070000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Camino al Cielo</title>
+    <desc lang="es">Una historia llena de drama, emociones y esperanza, donde la vida, el amor, la familia y las segundas oportunidades se entrelazan en el camino hacia un destino mejor.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/650705deed081e007591eef9.webp"/>
+  </programme>
+  <programme start="20261231070000 -0600" stop="20261231072500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los tres chiflados</title>
+    <desc lang="es">¡Los Tres Chiflados! Revive la época dorada de la comedia con Moe, Larry y Curly. Sus ocurrencias, golpes y disparatadas aventuras siguen regalándonos carcajadas. ¡Un clásico retro que nunca pasa de moda!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231073000 -0600" stop="20261231075500 -0600" channel="CTVLimon.cr">
+    <title lang="es">He-Man y los Amos del Universo</title>
+    <desc lang="es">¡He-Man y los Amos del Universo! Revive las emocionantes aventuras del príncipe Adam, quien con el poder de Grayskull se transforma en He-Man para defender Eternia de las maldades de Skeletor. ¡Un clásico animado inolvidable!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231080000 -0600" stop="20261231082500 -0600" channel="CTVLimon.cr">
+    <title lang="es">¡Halcones Galácticos!</title>
+    <desc lang="es">¡Halcones Galácticos! Viaja al espacio con esta legendaria serie animada de los años 80. Vive las aventuras de héroes biónicos que defienden la galaxia de los villanos. ¡Nostalgia, acción y emoción retro!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231083000 -0600" stop="20261231090000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los pitufos</title>
+    <desc lang="es">¡Los Pitufos! Revive la magia de esta divertida serie animada donde Papá Pitufo, Pitufina y sus pequeños amigos viven grandes aventuras en su aldea, enfrentando al malvado Gargamel. ¡Un clásico lleno de nostalgia!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231090000 -0600" stop="20261231092500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Zoids</title>
+    <desc lang="es">¡Zoids! Revive la emoción de esta increíble serie animada donde gigantescas máquinas de combate con forma de animales protagonizan épicas batallas. Robots, aventura, tecnología y acción que marcaron a toda una generación.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231093000 -0600" stop="20261231095500 -0600" channel="CTVLimon.cr">
+    <title lang="es">ThunderCats</title>
+    <desc lang="es">Revive las emocionantes aventuras de León-O y los felinos cósmicos, quienes luchan por proteger el Tercer Planeta contra las fuerzas del mal lideradas por Mumm-Ra. ¡Acción, magia y nostalgia de los años 80!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20261231100000 -0600" stop="20261231102500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Mazinger Z</title>
+    <desc lang="es">El legendario robot gigante pilotado por Koji Kabuto, que lucha para proteger a la humanidad de las fuerzas del mal del Doctor Infierno. ¡Acción, aventura y nostalgia de una época inolvidable!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20261231103000 -0600" stop="20261231104500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Show de Garfield y sus Amigos</title>
+    <desc lang="es">¡El Show de Garfield y sus Amigos! Disfruta las divertidas aventuras del gato más perezoso y glotón de la televisión, junto a Odie, Jon y sus amigos. ¡Humor, travesuras y mucha nostalgia para toda la familia!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20261231110000 -0600" stop="20261231112600 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Niñera</title>
+    <desc lang="es">Fran Fine, una encantadora y espontánea mujer que llega a trabajar como niñera en una elegante familia de Nueva York. ¡Romance, humor y situaciones inolvidables!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231113000 -0600" stop="20261231115500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Príncipe del Rap</title>
+    <desc lang="es">Will Smith, un joven de Filadelfia que llega a vivir a una lujosa mansión de Beverly Hills. Humor, música, familia y momentos inolvidables de la televisión.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231120000 -0600" stop="20261231124500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Star Trek, Viaje a las Estrellas</title>
+    <desc lang="es">Embárcate en emocionantes aventuras por el espacio junto al capitán Kirk y la tripulación del USS Enterprise. Ciencia ficción, exploración y grandes historias que hicieron historia en la televisión.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20261231130000 -0600" stop="20261231134500 -0600" channel="CTVLimon.cr">
+    <title lang="es">MacGyver</title>
+    <desc lang="es">Revive las aventuras del ingenioso agente secreto que, con inteligencia, creatividad y objetos cotidianos, logra escapar de cualquier peligro. Acción, suspenso e ingenio en una de las series más recordadas de la televisión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/5a304ec3c9bcd07165b00726.webp"/>
+  </programme>
+  <programme start="20261231140000 -0600" stop="20261231144500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Auto Fantástico</title>
+    <desc lang="es">Michael Knight y KITT, el automóvil inteligente con tecnología avanzada. Juntos combaten el crimen y defienden la justicia. ¡Acción, velocidad y nostalgia de los años 80!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/71364b90a8b02c38a76a38cb.webp"/>
+  </programme>
+  <programme start="20261231150000 -0600" stop="20261231154500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Lobo del Aire</title>
+    <desc lang="es">Revive las emocionantes aventuras de Stringfellow Hawke y su poderoso helicóptero supersónico Airwolf. Misiones secretas, persecuciones y acción espectacular en una de las series más recordadas de los años 80.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/1849266c7e83632cd83a38fe.webp"/>
+  </programme>
+  <programme start="20261231160000 -0600" stop="20261231164500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Mujer Maravilla</title>
+    <desc lang="es">Diana Prince, la heroína amazona que lucha contra el crimen y defiende la justicia con su fuerza extraordinaria, su lazo de la verdad y sus brazaletes mágicos. ¡Un clásico inolvidable!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/1ce74a69aac10863ecf9b2ee.webp"/>
+  </programme>
+  <programme start="20261231170000 -0600" stop="20261231172500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Tierra de Gigantes</title>
+    <desc lang="es">Un grupo de pasajeros cuyo avión llega a un misterioso mundo habitado por gigantes. Suspenso, ciencia ficción y supervivencia en una serie clásica inolvidable de los años 60.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/ee6e1a34b8289cd15d85a3a0.webp"/>
+  </programme>
+  <programme start="20261231173000 -0600" stop="20261231175500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Blanco y negro</title>
+    <desc lang="es">Arnold y Willis llegan a vivir con un millonario y su familia, donde entre humor, ocurrencias y lecciones de vida, descubren el valor de la amistad, el respeto y la familia.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/48563d4e0b05c46849b23a89.webp"/>
+  </programme>
+  <programme start="20261231180000 -0600" stop="20261231184500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Magníficos</title>
+    <desc lang="es">Cuatro veteranos con habilidades extraordinarias escapan de la injusticia y se convierten en héroes a sueldo, ayudando a quienes lo necesitan con ingenio, acción y valentía.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/617b0386a3e2231e9353adb3.webp"/>
+  </programme>
+  <programme start="20261231190000 -0600" stop="20261231192500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Dimensión Desconocida</title>
+    <desc lang="es">Prepárate para viajar a un mundo de misterio, suspenso y fenómenos inexplicables. Historias sorprendentes que desafían la imaginación y nos llevan más allá de la realidad. ¡Un clásico eterno de la televisión!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/5418755f4b763313208dd599.webp"/>
+  </programme>
+  <programme start="20261231193000 -0600" stop="20261231200000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Matrimonios con Hijos</title>
+    <desc lang="es">¡Matrimonios con Hijos! Revive las divertidas ocurrencias de la familia Bundy, con Al, Peggy, Kelly y Bud. Una comedia llena de sarcasmo, situaciones absurdas y humor familiar que marcó una época en la televisión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/48dab1e48f6817537dbc3b47.webp"/>
+  </programme>
+  <programme start="20261231200000 -0600" stop="20261231203000 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Familia Monster</title>
+    <desc lang="es">Vive las divertidas aventuras de una familia de monstruos muy peculiar que, entre enredos, humor y situaciones insólitas, intenta llevar una vida normal.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/ec5c82a3e7ded53ee01c28c3.webp"/>
+  </programme>
+  <programme start="20261231203000 -0600" stop="20261231210000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Locos Addams</title>
+    <desc lang="es">Disfruta las aventuras de la familia más peculiar y tenebrosa, donde el humor negro, las ocurrencias y lo extraño se mezclan en un mundo lleno de diversión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/145491b537fed66e97a02b47.webp"/>
+  </programme>
+  <programme start="20261231210000 -0600" stop="20261231214500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Camino al Cielo</title>
+    <desc lang="es">Una historia llena de drama, emociones y esperanza, donde la vida, el amor, la familia y las segundas oportunidades se entrelazan en el camino hacia un destino mejor.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/650705deed081e007591eef9.webp"/>
+  </programme>
+  <programme start="20261231220000 -0600" stop="20270101000000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Noche de Pelicula</title>
+    <desc lang="es">Disfruta de una selección de películas para todos los gustos, llenas de acción, romance, aventura y emoción. Acompáñanos y vive el mejor entretenimiento en tu pantalla.</desc>
+    <category lang="es">Peliculas</category>
+  </programme>
+  <programme start="20270101000000 -0600" stop="20270101040000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Madrugadas de Peliculas</title>
+    <desc lang="es">Disfruta de una selección de películas para todos los gustos, llenas de acción, romance, aventura y emoción. Acompáñanos y vive el mejor entretenimiento en tu pantalla.</desc>
+    <category lang="es">Peliculas</category>
+  </programme>
+  <programme start="20270101040000 -0600" stop="20270101043000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Tres Chiflados</title>
+    <desc lang="es">Disfruta de las disparatadas aventuras de Moe, Larry y Curly, un trío inolvidable que convierte cualquier situación cotidiana en un festival de golpes, ocurrencias y risas.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/13d49353dfe582fdf76e5ce5.webp"/>
+  </programme>
+  <programme start="20270101043000 -0600" stop="20270101050000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Escalofríos</title>
+    <desc lang="es">Prepárate para vivir historias de misterio, terror y suspenso. Cada episodio te llevará a un mundo sobrenatural lleno de criaturas extrañas, secretos y sorpresas inesperadas.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/22e00347657cd774ce0bf0fc.webp"/>
+  </programme>
+  <programme start="20270101050000 -0600" stop="20270101052500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Familia Monster</title>
+    <desc lang="es">¡Las Mañanitas Rancheras! Disfruta tus mañanas con la mejor música ranchera, grandes intérpretes y canciones inolvidables. Un programa lleno de tradición, alegría y música, ¡solo éxitos!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/649f96969c127cb00ec0cfab.webp"/>
+  </programme>
+  <programme start="20270101053000 -0600" stop="20270101055500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Locos Addams</title>
+    <desc lang="es">Disfruta las ocurrencias del ingenioso Tres Patines, el severo Juez y el Secretario. Un clásico de la comedia radial cubana, lleno de humor, enredos y carcajadas que nunca pasan de moda</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/000a5d92a21b1ddd027f580f.webp"/>
+  </programme>
+  <programme start="20270101060000 -0600" stop="20270101070000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Camino al Cielo</title>
+    <desc lang="es">Una historia llena de drama, emociones y esperanza, donde la vida, el amor, la familia y las segundas oportunidades se entrelazan en el camino hacia un destino mejor.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/650705deed081e007591eef9.webp"/>
+  </programme>
+  <programme start="20270101070000 -0600" stop="20270101072500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los tres chiflados</title>
+    <desc lang="es">¡Los Tres Chiflados! Revive la época dorada de la comedia con Moe, Larry y Curly. Sus ocurrencias, golpes y disparatadas aventuras siguen regalándonos carcajadas. ¡Un clásico retro que nunca pasa de moda!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101073000 -0600" stop="20270101075500 -0600" channel="CTVLimon.cr">
+    <title lang="es">He-Man y los Amos del Universo</title>
+    <desc lang="es">¡He-Man y los Amos del Universo! Revive las emocionantes aventuras del príncipe Adam, quien con el poder de Grayskull se transforma en He-Man para defender Eternia de las maldades de Skeletor. ¡Un clásico animado inolvidable!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101080000 -0600" stop="20270101082500 -0600" channel="CTVLimon.cr">
+    <title lang="es">¡Halcones Galácticos!</title>
+    <desc lang="es">¡Halcones Galácticos! Viaja al espacio con esta legendaria serie animada de los años 80. Vive las aventuras de héroes biónicos que defienden la galaxia de los villanos. ¡Nostalgia, acción y emoción retro!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101083000 -0600" stop="20270101090000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los pitufos</title>
+    <desc lang="es">¡Los Pitufos! Revive la magia de esta divertida serie animada donde Papá Pitufo, Pitufina y sus pequeños amigos viven grandes aventuras en su aldea, enfrentando al malvado Gargamel. ¡Un clásico lleno de nostalgia!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101090000 -0600" stop="20270101092500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Zoids</title>
+    <desc lang="es">¡Zoids! Revive la emoción de esta increíble serie animada donde gigantescas máquinas de combate con forma de animales protagonizan épicas batallas. Robots, aventura, tecnología y acción que marcaron a toda una generación.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101093000 -0600" stop="20270101095500 -0600" channel="CTVLimon.cr">
+    <title lang="es">ThunderCats</title>
+    <desc lang="es">Revive las emocionantes aventuras de León-O y los felinos cósmicos, quienes luchan por proteger el Tercer Planeta contra las fuerzas del mal lideradas por Mumm-Ra. ¡Acción, magia y nostalgia de los años 80!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20270101100000 -0600" stop="20270101102500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Mazinger Z</title>
+    <desc lang="es">El legendario robot gigante pilotado por Koji Kabuto, que lucha para proteger a la humanidad de las fuerzas del mal del Doctor Infierno. ¡Acción, aventura y nostalgia de una época inolvidable!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20270101103000 -0600" stop="20270101104500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Show de Garfield y sus Amigos</title>
+    <desc lang="es">¡El Show de Garfield y sus Amigos! Disfruta las divertidas aventuras del gato más perezoso y glotón de la televisión, junto a Odie, Jon y sus amigos. ¡Humor, travesuras y mucha nostalgia para toda la familia!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20270101110000 -0600" stop="20270101112600 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Niñera</title>
+    <desc lang="es">Fran Fine, una encantadora y espontánea mujer que llega a trabajar como niñera en una elegante familia de Nueva York. ¡Romance, humor y situaciones inolvidables!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101113000 -0600" stop="20270101115500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Príncipe del Rap</title>
+    <desc lang="es">Will Smith, un joven de Filadelfia que llega a vivir a una lujosa mansión de Beverly Hills. Humor, música, familia y momentos inolvidables de la televisión.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101120000 -0600" stop="20270101124500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Star Trek, Viaje a las Estrellas</title>
+    <desc lang="es">Embárcate en emocionantes aventuras por el espacio junto al capitán Kirk y la tripulación del USS Enterprise. Ciencia ficción, exploración y grandes historias que hicieron historia en la televisión.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270101130000 -0600" stop="20270101134500 -0600" channel="CTVLimon.cr">
+    <title lang="es">MacGyver</title>
+    <desc lang="es">Revive las aventuras del ingenioso agente secreto que, con inteligencia, creatividad y objetos cotidianos, logra escapar de cualquier peligro. Acción, suspenso e ingenio en una de las series más recordadas de la televisión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/5a304ec3c9bcd07165b00726.webp"/>
+  </programme>
+  <programme start="20270101140000 -0600" stop="20270101144500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Auto Fantástico</title>
+    <desc lang="es">Michael Knight y KITT, el automóvil inteligente con tecnología avanzada. Juntos combaten el crimen y defienden la justicia. ¡Acción, velocidad y nostalgia de los años 80!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/71364b90a8b02c38a76a38cb.webp"/>
+  </programme>
+  <programme start="20270101150000 -0600" stop="20270101154500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Lobo del Aire</title>
+    <desc lang="es">Revive las emocionantes aventuras de Stringfellow Hawke y su poderoso helicóptero supersónico Airwolf. Misiones secretas, persecuciones y acción espectacular en una de las series más recordadas de los años 80.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/1849266c7e83632cd83a38fe.webp"/>
+  </programme>
+  <programme start="20270101160000 -0600" stop="20270101164500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Mujer Maravilla</title>
+    <desc lang="es">Diana Prince, la heroína amazona que lucha contra el crimen y defiende la justicia con su fuerza extraordinaria, su lazo de la verdad y sus brazaletes mágicos. ¡Un clásico inolvidable!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/1ce74a69aac10863ecf9b2ee.webp"/>
+  </programme>
+  <programme start="20270101170000 -0600" stop="20270101172500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Tierra de Gigantes</title>
+    <desc lang="es">Un grupo de pasajeros cuyo avión llega a un misterioso mundo habitado por gigantes. Suspenso, ciencia ficción y supervivencia en una serie clásica inolvidable de los años 60.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/ee6e1a34b8289cd15d85a3a0.webp"/>
+  </programme>
+  <programme start="20270101173000 -0600" stop="20270101175500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Blanco y negro</title>
+    <desc lang="es">Arnold y Willis llegan a vivir con un millonario y su familia, donde entre humor, ocurrencias y lecciones de vida, descubren el valor de la amistad, el respeto y la familia.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/48563d4e0b05c46849b23a89.webp"/>
+  </programme>
+  <programme start="20270101180000 -0600" stop="20270101184500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Magníficos</title>
+    <desc lang="es">Cuatro veteranos con habilidades extraordinarias escapan de la injusticia y se convierten en héroes a sueldo, ayudando a quienes lo necesitan con ingenio, acción y valentía.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/617b0386a3e2231e9353adb3.webp"/>
+  </programme>
+  <programme start="20270101190000 -0600" stop="20270101192500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Dimensión Desconocida</title>
+    <desc lang="es">Prepárate para viajar a un mundo de misterio, suspenso y fenómenos inexplicables. Historias sorprendentes que desafían la imaginación y nos llevan más allá de la realidad. ¡Un clásico eterno de la televisión!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/5418755f4b763313208dd599.webp"/>
+  </programme>
+  <programme start="20270101193000 -0600" stop="20270101200000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Matrimonios con Hijos</title>
+    <desc lang="es">¡Matrimonios con Hijos! Revive las divertidas ocurrencias de la familia Bundy, con Al, Peggy, Kelly y Bud. Una comedia llena de sarcasmo, situaciones absurdas y humor familiar que marcó una época en la televisión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/48dab1e48f6817537dbc3b47.webp"/>
+  </programme>
+  <programme start="20270101200000 -0600" stop="20270101203000 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Familia Monster</title>
+    <desc lang="es">Vive las divertidas aventuras de una familia de monstruos muy peculiar que, entre enredos, humor y situaciones insólitas, intenta llevar una vida normal.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/ec5c82a3e7ded53ee01c28c3.webp"/>
+  </programme>
+  <programme start="20270101203000 -0600" stop="20270101210000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Locos Addams</title>
+    <desc lang="es">Disfruta las aventuras de la familia más peculiar y tenebrosa, donde el humor negro, las ocurrencias y lo extraño se mezclan en un mundo lleno de diversión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/145491b537fed66e97a02b47.webp"/>
+  </programme>
+  <programme start="20270101210000 -0600" stop="20270101214500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Camino al Cielo</title>
+    <desc lang="es">Una historia llena de drama, emociones y esperanza, donde la vida, el amor, la familia y las segundas oportunidades se entrelazan en el camino hacia un destino mejor.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/650705deed081e007591eef9.webp"/>
+  </programme>
+  <programme start="20270101220000 -0600" stop="20270102000000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Noche de Pelicula</title>
+    <desc lang="es">Disfruta de una selección de películas para todos los gustos, llenas de acción, romance, aventura y emoción. Acompáñanos y vive el mejor entretenimiento en tu pantalla.</desc>
+    <category lang="es">Peliculas</category>
+  </programme>
+  <programme start="20270102000000 -0600" stop="20270102040000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Madrugadas de Peliculas</title>
+    <desc lang="es">Disfruta de una selección de películas para todos los gustos, llenas de acción, romance, aventura y emoción. Acompáñanos y vive el mejor entretenimiento en tu pantalla.</desc>
+    <category lang="es">Peliculas</category>
+  </programme>
+  <programme start="20270102040000 -0600" stop="20270102043000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Tres Chiflados</title>
+    <desc lang="es">Disfruta de las disparatadas aventuras de Moe, Larry y Curly, un trío inolvidable que convierte cualquier situación cotidiana en un festival de golpes, ocurrencias y risas.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/13d49353dfe582fdf76e5ce5.webp"/>
+  </programme>
+  <programme start="20270102043000 -0600" stop="20270102050000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Escalofríos</title>
+    <desc lang="es">Prepárate para vivir historias de misterio, terror y suspenso. Cada episodio te llevará a un mundo sobrenatural lleno de criaturas extrañas, secretos y sorpresas inesperadas.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/22e00347657cd774ce0bf0fc.webp"/>
+  </programme>
+  <programme start="20270102050000 -0600" stop="20270102052500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Familia Monster</title>
+    <desc lang="es">¡Las Mañanitas Rancheras! Disfruta tus mañanas con la mejor música ranchera, grandes intérpretes y canciones inolvidables. Un programa lleno de tradición, alegría y música, ¡solo éxitos!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/649f96969c127cb00ec0cfab.webp"/>
+  </programme>
+  <programme start="20270102053000 -0600" stop="20270102055500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Locos Addams</title>
+    <desc lang="es">Disfruta las ocurrencias del ingenioso Tres Patines, el severo Juez y el Secretario. Un clásico de la comedia radial cubana, lleno de humor, enredos y carcajadas que nunca pasan de moda</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/000a5d92a21b1ddd027f580f.webp"/>
+  </programme>
+  <programme start="20270102060000 -0600" stop="20270102070000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Camino al Cielo</title>
+    <desc lang="es">Una historia llena de drama, emociones y esperanza, donde la vida, el amor, la familia y las segundas oportunidades se entrelazan en el camino hacia un destino mejor.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/650705deed081e007591eef9.webp"/>
+  </programme>
+  <programme start="20270102070000 -0600" stop="20270102072500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los tres chiflados</title>
+    <desc lang="es">¡Los Tres Chiflados! Revive la época dorada de la comedia con Moe, Larry y Curly. Sus ocurrencias, golpes y disparatadas aventuras siguen regalándonos carcajadas. ¡Un clásico retro que nunca pasa de moda!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102073000 -0600" stop="20270102075500 -0600" channel="CTVLimon.cr">
+    <title lang="es">He-Man y los Amos del Universo</title>
+    <desc lang="es">¡He-Man y los Amos del Universo! Revive las emocionantes aventuras del príncipe Adam, quien con el poder de Grayskull se transforma en He-Man para defender Eternia de las maldades de Skeletor. ¡Un clásico animado inolvidable!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102080000 -0600" stop="20270102082500 -0600" channel="CTVLimon.cr">
+    <title lang="es">¡Halcones Galácticos!</title>
+    <desc lang="es">¡Halcones Galácticos! Viaja al espacio con esta legendaria serie animada de los años 80. Vive las aventuras de héroes biónicos que defienden la galaxia de los villanos. ¡Nostalgia, acción y emoción retro!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102083000 -0600" stop="20270102090000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los pitufos</title>
+    <desc lang="es">¡Los Pitufos! Revive la magia de esta divertida serie animada donde Papá Pitufo, Pitufina y sus pequeños amigos viven grandes aventuras en su aldea, enfrentando al malvado Gargamel. ¡Un clásico lleno de nostalgia!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102090000 -0600" stop="20270102092500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Zoids</title>
+    <desc lang="es">¡Zoids! Revive la emoción de esta increíble serie animada donde gigantescas máquinas de combate con forma de animales protagonizan épicas batallas. Robots, aventura, tecnología y acción que marcaron a toda una generación.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102093000 -0600" stop="20270102095500 -0600" channel="CTVLimon.cr">
+    <title lang="es">ThunderCats</title>
+    <desc lang="es">Revive las emocionantes aventuras de León-O y los felinos cósmicos, quienes luchan por proteger el Tercer Planeta contra las fuerzas del mal lideradas por Mumm-Ra. ¡Acción, magia y nostalgia de los años 80!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20270102100000 -0600" stop="20270102102500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Mazinger Z</title>
+    <desc lang="es">El legendario robot gigante pilotado por Koji Kabuto, que lucha para proteger a la humanidad de las fuerzas del mal del Doctor Infierno. ¡Acción, aventura y nostalgia de una época inolvidable!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20270102103000 -0600" stop="20270102104500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Show de Garfield y sus Amigos</title>
+    <desc lang="es">¡El Show de Garfield y sus Amigos! Disfruta las divertidas aventuras del gato más perezoso y glotón de la televisión, junto a Odie, Jon y sus amigos. ¡Humor, travesuras y mucha nostalgia para toda la familia!</desc>
+    <category lang="es">Retro Animado</category>
+  </programme>
+  <programme start="20270102110000 -0600" stop="20270102112600 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Niñera</title>
+    <desc lang="es">Fran Fine, una encantadora y espontánea mujer que llega a trabajar como niñera en una elegante familia de Nueva York. ¡Romance, humor y situaciones inolvidables!</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102113000 -0600" stop="20270102115500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Príncipe del Rap</title>
+    <desc lang="es">Will Smith, un joven de Filadelfia que llega a vivir a una lujosa mansión de Beverly Hills. Humor, música, familia y momentos inolvidables de la televisión.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102120000 -0600" stop="20270102124500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Star Trek, Viaje a las Estrellas</title>
+    <desc lang="es">Embárcate en emocionantes aventuras por el espacio junto al capitán Kirk y la tripulación del USS Enterprise. Ciencia ficción, exploración y grandes historias que hicieron historia en la televisión.</desc>
+    <category lang="es">Retro</category>
+  </programme>
+  <programme start="20270102130000 -0600" stop="20270102134500 -0600" channel="CTVLimon.cr">
+    <title lang="es">MacGyver</title>
+    <desc lang="es">Revive las aventuras del ingenioso agente secreto que, con inteligencia, creatividad y objetos cotidianos, logra escapar de cualquier peligro. Acción, suspenso e ingenio en una de las series más recordadas de la televisión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/5a304ec3c9bcd07165b00726.webp"/>
+  </programme>
+  <programme start="20270102140000 -0600" stop="20270102144500 -0600" channel="CTVLimon.cr">
+    <title lang="es">El Auto Fantástico</title>
+    <desc lang="es">Michael Knight y KITT, el automóvil inteligente con tecnología avanzada. Juntos combaten el crimen y defienden la justicia. ¡Acción, velocidad y nostalgia de los años 80!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/71364b90a8b02c38a76a38cb.webp"/>
+  </programme>
+  <programme start="20270102150000 -0600" stop="20270102154500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Lobo del Aire</title>
+    <desc lang="es">Revive las emocionantes aventuras de Stringfellow Hawke y su poderoso helicóptero supersónico Airwolf. Misiones secretas, persecuciones y acción espectacular en una de las series más recordadas de los años 80.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/1849266c7e83632cd83a38fe.webp"/>
+  </programme>
+  <programme start="20270102160000 -0600" stop="20270102164500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Mujer Maravilla</title>
+    <desc lang="es">Diana Prince, la heroína amazona que lucha contra el crimen y defiende la justicia con su fuerza extraordinaria, su lazo de la verdad y sus brazaletes mágicos. ¡Un clásico inolvidable!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/1ce74a69aac10863ecf9b2ee.webp"/>
+  </programme>
+  <programme start="20270102170000 -0600" stop="20270102172500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Tierra de Gigantes</title>
+    <desc lang="es">Un grupo de pasajeros cuyo avión llega a un misterioso mundo habitado por gigantes. Suspenso, ciencia ficción y supervivencia en una serie clásica inolvidable de los años 60.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/ee6e1a34b8289cd15d85a3a0.webp"/>
+  </programme>
+  <programme start="20270102173000 -0600" stop="20270102175500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Blanco y negro</title>
+    <desc lang="es">Arnold y Willis llegan a vivir con un millonario y su familia, donde entre humor, ocurrencias y lecciones de vida, descubren el valor de la amistad, el respeto y la familia.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/48563d4e0b05c46849b23a89.webp"/>
+  </programme>
+  <programme start="20270102180000 -0600" stop="20270102184500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Magníficos</title>
+    <desc lang="es">Cuatro veteranos con habilidades extraordinarias escapan de la injusticia y se convierten en héroes a sueldo, ayudando a quienes lo necesitan con ingenio, acción y valentía.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/617b0386a3e2231e9353adb3.webp"/>
+  </programme>
+  <programme start="20270102190000 -0600" stop="20270102192500 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Dimensión Desconocida</title>
+    <desc lang="es">Prepárate para viajar a un mundo de misterio, suspenso y fenómenos inexplicables. Historias sorprendentes que desafían la imaginación y nos llevan más allá de la realidad. ¡Un clásico eterno de la televisión!</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/5418755f4b763313208dd599.webp"/>
+  </programme>
+  <programme start="20270102193000 -0600" stop="20270102200000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Matrimonios con Hijos</title>
+    <desc lang="es">¡Matrimonios con Hijos! Revive las divertidas ocurrencias de la familia Bundy, con Al, Peggy, Kelly y Bud. Una comedia llena de sarcasmo, situaciones absurdas y humor familiar que marcó una época en la televisión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/48dab1e48f6817537dbc3b47.webp"/>
+  </programme>
+  <programme start="20270102200000 -0600" stop="20270102203000 -0600" channel="CTVLimon.cr">
+    <title lang="es">La Familia Monster</title>
+    <desc lang="es">Vive las divertidas aventuras de una familia de monstruos muy peculiar que, entre enredos, humor y situaciones insólitas, intenta llevar una vida normal.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/ec5c82a3e7ded53ee01c28c3.webp"/>
+  </programme>
+  <programme start="20270102203000 -0600" stop="20270102210000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Los Locos Addams</title>
+    <desc lang="es">Disfruta las aventuras de la familia más peculiar y tenebrosa, donde el humor negro, las ocurrencias y lo extraño se mezclan en un mundo lleno de diversión.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/145491b537fed66e97a02b47.webp"/>
+  </programme>
+  <programme start="20270102210000 -0600" stop="20270102214500 -0600" channel="CTVLimon.cr">
+    <title lang="es">Camino al Cielo</title>
+    <desc lang="es">Una historia llena de drama, emociones y esperanza, donde la vida, el amor, la familia y las segundas oportunidades se entrelazan en el camino hacia un destino mejor.</desc>
+    <category lang="es">Retro</category>
+    <icon src="https://ctvlimon.com/uploads/650705deed081e007591eef9.webp"/>
+  </programme>
+  <programme start="20270102220000 -0600" stop="20270103000000 -0600" channel="CTVLimon.cr">
+    <title lang="es">Noche de Pelicula</title>
+    <desc lang="es">Disfruta de una selección de películas para todos los gustos, llenas de acción, romance, aventura y emoción. Acompáñanos y vive el mejor entretenimiento en tu pantalla.</desc>
+    <category lang="es">Peliculas</category>
+  </programme>
+</tv>
